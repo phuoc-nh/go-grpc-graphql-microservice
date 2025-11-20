@@ -1,0 +1,8 @@
+services:
+  account:
+  order:
+  graphql:
+  catalog:
+  account-db:
+  catalog-db:
+  order-db:
